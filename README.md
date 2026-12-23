@@ -1,7 +1,4 @@
 # Sam’s Cleaning
-
-Extract the ZIP. Open public/index.html to preview locally. All front-end assets are included. The contact fallback opens a draft in the visitor’s email app. They must send it themselves.
-
 ## Launch checklist
 
 1. Edit public/config.js. Confirm the recipient email, replace the sample phone, verify service areas and approve the sample CAD tiers. Each row gives the inclusive upper square footage, residential visit price (null for hourly), and hourly price per cleaner. The same table runs the calculator and server. Listed flat prices are the entire charge. No extra tax is added. Edit service text and checklists in public/app.js.
